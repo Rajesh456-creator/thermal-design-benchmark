@@ -1,0 +1,11 @@
+{
+  "tube": "T3",
+  "shell": "S1",
+  "allocation": "hot_in_tube",
+  "n_parallel": 1,
+  "n_hairpins": 6,
+  "cost_usd": 14100,
+  "dP_tube_kPa": 5.39,
+  "dP_annulus_kPa": 1.28,
+  "duty_kW": 43.88
+}

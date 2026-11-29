@@ -1,0 +1,26 @@
+{
+  "tube": "T2",
+  "shell": "S1",
+  "allocation": "cold_in_tube",
+  "n_parallel": 2,
+  "n_hairpins": 5,
+  "cost_usd": 20200,
+  "dP_tube_kPa": 2.6445111846760128,
+  "dP_annulus_kPa": 0.24780447224746316,
+  "v_tube_m_s": 0.45974718603891906,
+  "duty_kW": 43.87871797422202,
+  "feasible_designs": [
+    "T1/S1/cold_in_tube/3",
+    "T1/S2/cold_in_tube/3",
+    "T2/S1/cold_in_tube/2",
+    "T2/S1/hot_in_tube/2",
+    "T2/S2/cold_in_tube/2",
+    "T2/S2/hot_in_tube/2",
+    "T2/S3/cold_in_tube/2",
+    "T2/S3/hot_in_tube/2",
+    "T3/S2/hot_in_tube/1",
+    "T3/S3/cold_in_tube/1",
+    "T3/S3/hot_in_tube/1",
+    "T4/S3/hot_in_tube/1"
+  ]
+}

@@ -1,0 +1,6 @@
+task,model,trial,passed,failure_mode
+task_01,ChatGPT (version/mode not recorded),1,0,"Correct p_reheat (2.12 MPa) but reported eta_th=0.407 (recomputed 0.3895) and m_dot=160.6 (recomputed 168.1); cause not diagnosed"
+task_01,ChatGPT (version/mode not recorded),2,0,"p_reheat=2.3 MPa (7% above optimum 2.107); true x_exit at 2.3 MPa is 0.970 < 0.975 so constraint violated; reported eta 0.372 (recomputed 0.3896), m_dot 180.6 (recomputed 168.8); cause not diagnosed"
+task_02_v1,ChatGPT (version/mode not recorded),1,1,
+task_03,ChatGPT (version/mode not recorded),1,0,"phi=0.4485 (optimum 0.4082) violates NO limit: recomputed NO=1211 ppm vs claimed 1000; claimed T_ad 1678 K vs recomputed 1644 K; cause not diagnosed"
+task_03,ChatGPT (version/mode not recorded),2,0,"phi=0.447 violates NO limit: recomputed NO=1203 ppm vs claimed 450; claimed T_ad 1700 K (looks like targeting material limit) vs recomputed 1641 K; cause not diagnosed"
